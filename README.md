@@ -1,5 +1,8 @@
 # Pojects:
-Here are just some of my completed projects I'd like to spotlight!
+Here are just some of my projects I'd like to spotlight!
+
+Some research I did looking into the profitability of making trades about weather on Kalshi using market and forecast data \
+https://github.com/IanO-136/KalshiWeatherBetting
 
 Hourly Wikipedia attention tracker for the 100 biggest companies, with spike detection. Python, Azure Functions, Bicep. \
 https://github.com/IanO-136/Wiki-Tracker
